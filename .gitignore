@@ -1,0 +1,6 @@
+__pycache__/
+# Jeux générés : recréés à l'identique par « python dataset.py »
+partie2/data/
+# Sauvegardes temporaires d'un entraînement interrompu
+*.ckpt
+*.tmp
